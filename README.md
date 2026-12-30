@@ -10,6 +10,8 @@ Pandas over then Tulipy technical indicators library.
 
 This project is created to integrate **tulipy** functions with **Pandas** library.
 
+When using a rolling indicator, compare the result index with the input index after the initial window. Try a series shorter than the window as a separate case. Check the [wrapper implementation](pantulipy), [package setup](setup.py) and [dependency list](requirements.txt) for this version.
+
 ## Requirements
  * numpy
  * pandas
